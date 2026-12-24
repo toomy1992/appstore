@@ -268,24 +268,6 @@
       "required": false,
       "env_variable": "ENDURAIN_BEHIND_PROXY",
       "default": false
-    },
-    {
-      "type": "text",
-      "label": "Frontend Protocol",
-      "hint": "Protocol for frontend communication: http (default) or https (when behind HTTPS reverse proxy)",
-      "required": false,
-      "env_variable": "ENDURAIN_FRONTEND_PROTOCOL",
-      "default": "http",
-      "options": [
-        {
-          "label": "HTTP",
-          "value": "http"
-        },
-        {
-          "label": "HTTPS",
-          "value": "https"
-        }
-      ]
     }
   ],
   "exposable": true,

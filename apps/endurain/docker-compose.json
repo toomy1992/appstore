@@ -102,10 +102,6 @@
                 {
                     "key": "BEHIND_PROXY",
                     "value": "${ENDURAIN_BEHIND_PROXY:-false}"
-                },
-                {
-                    "key": "FRONTEND_PROTOCOL",
-                    "value": "${ENDURAIN_FRONTEND_PROTOCOL:-http}"
                 }
             ],
             "volumes": [
