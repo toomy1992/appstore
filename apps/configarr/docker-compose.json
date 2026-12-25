@@ -3,7 +3,7 @@
   "schemaVersion": 2,
   "services": [
     {
-      "image": "ghcr.io/raydak-labs/configarr:1.43.1",
+      "image": "ghcr.io/raydak-labs/configarr:1.44.2",
       "name": "configarr",
       "isMain": true,
       "internalPort": 3000,
